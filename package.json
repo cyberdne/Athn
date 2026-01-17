@@ -12,7 +12,7 @@
   "dependencies": {
     "exceljs": "^4.3.0",
     "input": "^1.0.1",
-    "tar": "^6.1.13",
+    "tar": "^7.5.3",
     "telegraf": "^4.11.0",
     "telegram": "^2.14.7"
   },
